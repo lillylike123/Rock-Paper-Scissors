@@ -6,11 +6,18 @@ body {
 }
 
 button {
-    padding: 10px 20px;
-    font-size: 16px;
+    padding: 15px 25px;
+    font-size: 18px;
     margin: 5px;
     cursor: pointer;
     background-color: rgb(254, 211, 155);
+    transition: transform 0.1s;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+button:active {
+    transform: scale(0.95);
 }
 
 #scoreboard {
@@ -20,7 +27,8 @@ button {
 }
 
 #result-message {
-    font-size: 18px;
-    margin: 20px 0;
-    height: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+    min-height: 30px;
 }
