@@ -32,3 +32,11 @@ button:active {
     color: #000000;
     min-height: 30px;
 }
+
+.random-event {
+    position: fixed;
+    border: 3px solid black;
+    border-radius: 10px;
+    z-index: 1000;
+
+}
